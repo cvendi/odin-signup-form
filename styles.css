@@ -36,6 +36,18 @@ main {
     height: 100vh;
 }
 
+.image-credit {
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+    color: white;
+    text-decoration: none;
+}
+
+.image-credit a {
+    color:white;
+}
+
 .odin-logo {
     width: 100px;
     height: auto;
@@ -83,7 +95,7 @@ main {
     margin-top: 2%;
     margin-bottom: 5%;
     width: 100%;
-    gap: 25px;
+    gap: 15px;
 }
 
 .form-fields input {
