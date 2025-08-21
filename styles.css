@@ -12,6 +12,8 @@ main {
     gap: 25px;
 }
 
+
+/* Left side bar */
 .left-side {
     position: relative;
 }
@@ -29,6 +31,10 @@ main {
     justify-content: center;
 }
 
+.logo-bg {
+    height: 100vh;
+}
+
 .odin-logo {
     width: 100px;
     height: auto;
@@ -39,6 +45,74 @@ main {
     font-size: 3rem;
 }
 
-.logo-bg {
-    height: 100vh;
+/* Right side bar */
+.right-side {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.welcome-message {
+    margin-top: 5%;
+    margin-left: 5%;
+    width: 75%;
+}
+
+.welcome-message p {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.signup-form {
+    margin-top: 5%;
+    margin-left: 5%;
+    width: 75%;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.signup-form span {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.form-fields {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-top: 2%;
+    margin-bottom: 5%;
+    width: 100%;
+    gap: 25px;
+}
+
+.form-fields input {
+    width: 400px;
+    height: 50px;
+    border: 2px gray solid;
+    border-radius: 5px;
+}
+
+.form-fields input:invalid {
+    border-color: red;
+}
+
+.create-account {
+    margin-top: 2%;
+    margin-left: 5%;
+    width: 75%;
+}
+
+.create-account button {
+    width: 250px;
+    height: 50px;
+    background-color: #596D48;
+    color: white;
+    border: 1px gray solid;
+    border-radius: 10px;
+}
+
+.create-account a {
+    color: #596D48;
+    text-decoration: none;
+    font-weight: bold;
 }
