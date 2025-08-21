@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.left-side {
+    position: relative;
+}
+
+.logo-div {
+    display: flex;
+    position: absolute;
+    background-color: black;
+    opacity: 75%;
+    top: 25%;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.odin-logo {
+    width: 100px;
+    height: auto;
+}
+
+.odin-text {
+    color: white;
+    font-size: 3rem;
+}
+
+.logo-bg {
+    height: 100vh;
+}
