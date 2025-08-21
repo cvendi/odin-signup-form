@@ -1,3 +1,8 @@
+@font-face {
+  font-family: "Norse";
+  src: url("Norse-Bold.otf") format("opentype");
+}
+
 * {
     box-sizing: border-box;
 }
@@ -55,7 +60,8 @@ main {
 
 .odin-text {
     color: white;
-    font-size: 3rem;
+    font-size: 6rem;
+    font-family: 'Norse';
 }
 
 /* Right side bar */
@@ -73,7 +79,6 @@ main {
 
 .welcome-message p {
     font-size: 1.5rem;
-    font-weight: bold;
 }
 
 .signup-form {
